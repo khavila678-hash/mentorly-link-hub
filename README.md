@@ -1,73 +1,218 @@
-# Welcome to your Lovable project
+# Alumni Connect Hub
 
-## Project info
+Create a highly professional web/mobile application called "Alumni".
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Purpose:
 
-## How can I edit this code?
+Alumni is a smart networking and mentorship platform that connects alumni with current students to provide mentorship, career guidance, industry insights, and professional networking opportunities.
 
-There are several ways of editing your application.
+Design Philosophy:
 
-**Use Lovable**
+The application must feel modern, premium, and highly intuitive. Use psychologically attractive UI principles that keep users engaged and make navigation effortless.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Psychology-Based UX Requirements:
 
-Changes made via Lovable will be committed automatically to this repo.
+- Use a clean minimal interface with strong visual hierarchy
 
-**Use your preferred IDE**
+- Use colors that build trust and professionalism (deep blue, white, soft gradients)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Apply attention-driven design (contrast, spacing, card layouts)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- Include subtle animations and smooth transitions
 
-Follow these steps:
+- Ensure users can complete actions within 2–3 clicks
+
+- Make the interface extremely user friendly and intuitive
+
+- Use modern UI components such as cards, profile panels, and dashboards
+
+- Include engaging micro-interactions
+
+User Roles:
+
+1. Alumni
+
+2. Students
+
+Authentication:
+
+- Secure signup and login
+
+- Role-based access (Alumni or Student)
+
+Alumni Features:
+
+Alumni can create professional profiles including:
+
+- Full Name
+
+- Education
+
+- Current Job Title
+
+- Company
+
+- Years of Experience
+
+- Skills / Expertise
+
+- Industry Domain
+
+- Professional Bio
+
+- Profile Picture
+
+- Mentorship availability
+
+Student Features:
+
+Students should be able to:
+
+- Search alumni by skills, industry, or company
+
+- Browse alumni directory
+
+- View alumni profiles
+
+- Send mentorship requests with a message
+
+Mentorship Request System:
+
+Students can send requests to alumni.
+
+Each request contains:
+
+- Student Name
+
+- Message
+
+- Request Status (Pending / Accepted / Rejected)
+
+- Timestamp
+
+Alumni Dashboard:
+
+Alumni can:
+
+- View mentorship requests
+
+- Accept or reject requests
+
+- See student profiles
+
+Student Dashboard:
+
+Students can:
+
+- Track sent mentorship requests
+
+- See request status
+
+- Manage mentorship connections
+
+Database Models:
+
+Users
+
+- id
+
+- name
+
+- email
+
+- password
+
+- role
+
+AlumniProfile
+
+- id
+
+- user_id
+
+- education
+
+- company
+
+- experience
+
+- skills
+
+- industry
+
+- bio
+
+- profile_photo
+
+MentorshipRequests
+
+- id
+
+- student_id
+
+- alumni_id
+
+- message
+
+- status
+
+- created_at
+
+Pages Required:
+
+1. Landing Page (modern and visually attractive)
+
+2. Login / Signup
+
+3. Alumni Directory
+
+4. Alumni Profile Page
+
+5. Search and Filter Page
+
+6. Student Dashboard
+
+7. Alumni Dashboard
+
+8. Mentorship Request Management Page
+
+Non-Functional Requirements:
+
+- Mobile responsive design
+
+- Fast loading
+
+- Secure authentication
+
+- Professional UI
+
+- Role-based access
+
+- Clean database structure
+
+Goal:
+
+Build a clean, professional MVP version of the "Alumni" platform that demonstrates profile creation, alumni discovery, mentorship requests, and a smooth, engaging user experience.
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://mentorly-link-hub.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/039b7412-7021-44cb-b659-557950bdcf13).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
